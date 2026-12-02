@@ -18,9 +18,9 @@ def load_data(): #sedang membangun fungsi, fungsi bernama load data
   cabang=pd.read_excel(file, sheet_name="Dimensi Cabang")
   fakta=pd.read_excel(file, sheet_name="Fakta Penjualan")
 #menggabungkan tabel
-  data=fakta.merge(waktu,on="ID Waktu", validaty="many_to_one")
-  data=data.merge(produk,on="ID Produk", validaty="many_to_one")
-  data=data.merge(cabang,on="ID Cabang", validaty="many_to_one")
+  data=fakta.merge(waktu,on="ID Waktu", validate="many_to_one")
+  data=data.merge(produk,on="ID Produk", validate="many_to_one")
+  data=data.merge(cabang,on="ID Cabang", validate="many_to_one")
   return data
 data=load_data()
 
