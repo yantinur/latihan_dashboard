@@ -1,0 +1,5 @@
+streamlit>=1.51 #menggambarkan versi dr streamlit
+pandas
+openpyxl
+plotly
+#mengelist library yg dibutuhkan didalam python utk membuat dashboard
