@@ -39,7 +39,7 @@ def format_angka(angka):
 #membuat KPI
 total_penjualan=df["Total Penjualan"].sum()
 total_unit=df["Jumlah Terjual"].sum()
-col1, col2=st.coluns(2)
+col1, col2=st.columns(2)
 col1.metric("Total Penjualan","Rp"+format_angka(total_penjualan),border=True)
 col2.metric("Jumlah Produk Terjual",format_angka(total_unit)+" unit",border=True)
 
