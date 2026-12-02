@@ -49,7 +49,7 @@ bulanan=bulanan.sort_values("Bulan")
 bulanan["Penjualan (Juta)"]=(bulanan["Total Penjualan"]/1000000)
 
 #Agregasi Penjualan per produ
-per_produk=df.groupby("Nama Poduk",as_index=False) ["Total Penjualan"].sum()
+per_produk = df.groupby("Nama Produk", as_index=False)["Total Penjualan"].sum()
 per_produk["Penjualan (Juta)"]=per_produk["Total Penjualan"]/1000000
 
 #membuat grafik
