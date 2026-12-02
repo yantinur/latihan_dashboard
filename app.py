@@ -7,7 +7,7 @@ from pathlib import Path
 #pengaturan halaman
 st.set_page_config(page_title="Dashboard Penjualan",layout='wide')
 st.title("Dashboard Penjualan")
-st.captions("Sales Performance Analysis | Januari-Juni 2026")
+st.caption("Sales Performance Analysis | Januari-Juni 2026")
 
 #membaca data excel
 file=Path(__file__).parent / "13. Data Penjualan (Latihan).xlsx" #menginput data 
