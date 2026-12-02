@@ -57,7 +57,7 @@ col1, col2=st.columns(2)
 #Grafik1:Line Chart
 with col1:
   st.subheader("Tren Penjualan Bulanan")
-  st.captions("Dalam juta rupiah")
+  st.caption("Dalam juta rupiah")
   fig1=px.line(bulanan,x="Bulan",y="Penjualan (Juta)",markers=True,next="Penjualan (Juta)")
   fig1.update_traces(line_color="#4389cc",fill="tozeroy",fillcolor="rgba(67,137,204,0,12)",texttemplate="%{text:,1f}",textposition="top center",cliponaxis=False)
   st.plotly_chart(fig1, width=="stretch")
